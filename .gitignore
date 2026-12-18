@@ -1,0 +1,6 @@
+.claude/
+
+# Never commit personal workout logs or backups
+*log*.json
+*history*.json
+*progress*.json
