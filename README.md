@@ -17,3 +17,8 @@ Use **History -> Backup -> Export / Import** to back up or move the log. Import 
 Never commit exported logs to this repo.
 
 Originally built as a Claude artifact.
+
+## Feature ideas
+
+**Suggest a feature** in the app saves ideas on the device and submits them as GitHub issues on this repo
+(filled in, then confirmed on GitHub). The code is `ideas.js`, the same file in every app.
